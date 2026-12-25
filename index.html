@@ -6,30 +6,146 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>הישן יתחדש והחדש יתקדש: סמינר פתיחת שנה תשפ"ז</title>
 <style>
-body{margin:0;background:#fff6e9;color:#14205c;font:18px/1.6 Arial,sans-serif;text-align:center}
-header{background:linear-gradient(135deg,#2438b8,#3fa9e8);color:#fff;padding:40px 20px}
-h1{margin:0;font-size:clamp(28px,6vw,44px);line-height:1.25}
-main{max-width:720px;margin:auto;padding:24px 16px}
-video{width:100%;border-radius:14px;background:#000}
-.links{display:grid;gap:14px;margin-top:20px}
-.links a{display:block;background:#fff;border-radius:14px;padding:18px;text-decoration:none;color:#2438b8;font-size:22px;font-weight:bold;border-bottom:5px solid #ff9f45}
-.links small{display:block;font-size:16px;font-weight:normal;color:#14205c}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff6e9;color:#14205c;font:18px/1.7 Arial,sans-serif}
+header{background:linear-gradient(rgba(36,56,184,.55),rgba(20,32,92,.85)),url(photos/01.jpg) center/cover;color:#fff;text-align:center;padding:90px 20px 70px}
+h1{margin:0;font-size:clamp(30px,7vw,56px);line-height:1.2}
+nav{position:sticky;top:0;z-index:2;background:#2438b8;display:flex;flex-wrap:wrap;justify-content:center}
+nav a{color:#fff;text-decoration:none;font-weight:bold;padding:10px 16px}
+section{max-width:900px;margin:auto;padding:36px 16px;scroll-margin-top:50px}
+h2{color:#2438b8;text-align:center;margin:0 0 18px;line-height:1.3}
+h3{color:#2438b8;margin:26px 0 8px}
+video,#slide{width:100%;border-radius:14px;display:block;background:#000}
+#slide{background:#fff;box-shadow:0 4px 18px #14205c22}
+.controls{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:12px}
+.btn{font:bold 17px Arial;background:#ff9f45;color:#14205c;border:0;border-radius:30px;padding:10px 24px;cursor:pointer;text-decoration:none}
+.center{text-align:center;margin-top:14px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
+.gallery button{border:0;padding:0;background:none;cursor:pointer}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}
+dialog{border:0;padding:0;background:none;max-width:95vw;max-height:95vh}
+dialog img{max-width:95vw;max-height:90vh;display:block;border-radius:10px}
+dialog::backdrop{background:#000d}
+.leg{background:#fff;border-radius:12px;border-right:8px solid;padding:12px 18px;margin:12px 0}
+.leg b{display:block;font-size:21px}
+footer{background:#14205c;color:#fff;text-align:center;padding:24px 16px 10px}
+.credit{text-align:left;font-size:13px;opacity:.75;margin-top:18px}
 </style>
 </head>
 <body>
 <header>
 <h1>הישן יתחדש והחדש יתקדש</h1>
 <p>השתלמות מנהלים ומנהלות בתרבות יהודית-ישראלית<br>סמינר פתיחת שנה | 24-25.12.2026 | תל אביב</p>
+<p>יומיים של למידה, שיחה, מוזיקה ושורשים בלב תל אביב, שמחברים בין הזהות היהודית העכשווית ליהדות התפוצות.</p>
 </header>
-<main>
-<p>יומיים של למידה, שיחה, מוזיקה ושורשים בלב תל אביב, שמחברים בין הזהות היהודית העכשווית ליהדות התפוצות. מוזמנים לטעום, ולהצטרף למסע.</p>
-<video src="video.mp4" controls playsinline preload="metadata"></video>
-<div class="links">
-<a href="video.mp4">סרטון הסמינר<small>פחות משתי דקות, עם מוזיקה</small></a>
-<a href="photos.pdf">מצגת התמונות<small>רגעים מהסמינר</small></a>
-<a href="seminar.pptx">מצגת הסמינר<small>להורדה (PowerPoint)</small></a>
-<a href="summary.html">סיכום מפגש יום שישי<small>חמש הרגליים של העם היהודי</small></a>
+<nav><a href="#video">סרטון</a><a href="#photos">תמונות</a><a href="#deck">מצגת</a><a href="#summary">סיכום</a></nav>
+
+<section id="video">
+<h2>הסרטון</h2>
+<video src="video.mp4" controls playsinline preload="metadata" poster="photos/01.jpg"></video>
+</section>
+
+<section id="photos">
+<h2>רגעים מהסמינר</h2>
+<div class="gallery">
+<button type="button" data-src="photos/01.jpg"><img src="photos/01.jpg" alt="תמונה 1 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/02.jpg"><img src="photos/02.jpg" alt="תמונה 2 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/03.jpg"><img src="photos/03.jpg" alt="תמונה 3 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/04.jpg"><img src="photos/04.jpg" alt="תמונה 4 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/05.jpg"><img src="photos/05.jpg" alt="תמונה 5 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/06.jpg"><img src="photos/06.jpg" alt="תמונה 6 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/07.jpg"><img src="photos/07.jpg" alt="תמונה 7 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/08.jpg"><img src="photos/08.jpg" alt="תמונה 8 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/09.jpg"><img src="photos/09.jpg" alt="תמונה 9 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/10.jpg"><img src="photos/10.jpg" alt="תמונה 10 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/11.jpg"><img src="photos/11.jpg" alt="תמונה 11 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/12.jpg"><img src="photos/12.jpg" alt="תמונה 12 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/13.jpg"><img src="photos/13.jpg" alt="תמונה 13 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/14.jpg"><img src="photos/14.jpg" alt="תמונה 14 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/15.jpg"><img src="photos/15.jpg" alt="תמונה 15 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/16.jpg"><img src="photos/16.jpg" alt="תמונה 16 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/17.jpg"><img src="photos/17.jpg" alt="תמונה 17 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/18.jpg"><img src="photos/18.jpg" alt="תמונה 18 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/19.jpg"><img src="photos/19.jpg" alt="תמונה 19 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/20.jpg"><img src="photos/20.jpg" alt="תמונה 20 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/21.jpg"><img src="photos/21.jpg" alt="תמונה 21 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/22.jpg"><img src="photos/22.jpg" alt="תמונה 22 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/23.jpg"><img src="photos/23.jpg" alt="תמונה 23 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/24.jpg"><img src="photos/24.jpg" alt="תמונה 24 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/25.jpg"><img src="photos/25.jpg" alt="תמונה 25 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/26.jpg"><img src="photos/26.jpg" alt="תמונה 26 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/27.jpg"><img src="photos/27.jpg" alt="תמונה 27 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/28.jpg"><img src="photos/28.jpg" alt="תמונה 28 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/29.jpg"><img src="photos/29.jpg" alt="תמונה 29 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/30.jpg"><img src="photos/30.jpg" alt="תמונה 30 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/31.jpg"><img src="photos/31.jpg" alt="תמונה 31 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/32.jpg"><img src="photos/32.jpg" alt="תמונה 32 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/33.jpg"><img src="photos/33.jpg" alt="תמונה 33 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/34.jpg"><img src="photos/34.jpg" alt="תמונה 34 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/35.jpg"><img src="photos/35.jpg" alt="תמונה 35 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/36.jpg"><img src="photos/36.jpg" alt="תמונה 36 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/37.jpg"><img src="photos/37.jpg" alt="תמונה 37 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/38.jpg"><img src="photos/38.jpg" alt="תמונה 38 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/39.jpg"><img src="photos/39.jpg" alt="תמונה 39 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/40.jpg"><img src="photos/40.jpg" alt="תמונה 40 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/41.jpg"><img src="photos/41.jpg" alt="תמונה 41 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/42.jpg"><img src="photos/42.jpg" alt="תמונה 42 מהסמינר" loading="lazy"></button>
+<button type="button" data-src="photos/43.jpg"><img src="photos/43.jpg" alt="תמונה 43 מהסמינר" loading="lazy"></button>
 </div>
-</main>
+<p class="center"><a class="btn" href="photos.pdf" download>להורדת מצגת התמונות</a></p>
+</section>
+
+<section id="deck">
+<h2>מצגת הסמינר</h2>
+<img id="slide" alt="שקף מהמצגת">
+<div class="controls">
+<button type="button" class="btn" id="prev">הקודם</button>
+<span id="count"></span>
+<button type="button" class="btn" id="next">הבא</button>
+</div>
+<p class="center"><a href="seminar.pptx" download>להורדת המצגת (PowerPoint)</a></p>
+</section>
+
+<section id="summary">
+<h2>חמש הרגליים עליהן עומד העם היהודי</h2>
+<p>שיחה והשראה עם אברהם אינפלד, הוגה דעות ואיש חינוך ותיק בתחום העמיות היהודית<br>יום שישי, ט"ו בטבת תשפ"ז, 25.12.2026 | תל אביב</p>
+
+<h3>הרעיון המרכזי</h3>
+<p>עמיות יהודית דומה לשולחן. הוא יציב כשהוא עומד על חמש רגליים, וגם על שלוש לפחות. כל אחד ואחת יכולים להתחבר דרך רגליים אחרות, והשותפות נשמרת כשיש ביניהן חפיפה. כך נוצר מקום למגוון קולות, בישראל ובתפוצות.</p>
+
+<h3>חמש הרגליים</h3>
+<div class="leg" style="border-color:#2438b8"><b>זיכרון</b>זיכרון משותף מיציאת מצרים ועד תקומת ישראל. זיכרון, ולא רק היסטוריה, כי כוחו בערכים שהוא מנחיל באמצעות סיפורים.</div>
+<div class="leg" style="border-color:#e0577a"><b>משפחה</b>הזדהות עם משפחת העם היהודי: משפחה מורחבת ורבת קולות.</div>
+<div class="leg" style="border-color:#e8892b"><b>מעמד הר סיני</b>שותפות של כל העם באמנה של תיקון עולם.</div>
+<div class="leg" style="border-color:#1c9c8c"><b>ישראל</b>אהבה לארץ ולמדינה, הנושאת באחריות להבטיח קיום יהודי משמעותי.</div>
+<div class="leg" style="border-color:#6a4bc4"><b>עברית</b>הנחלת השפה מדור לדור כבסיס לקשר ולתקשורת עמוקים.</div>
+
+<h3>שאלות לחדר המורים</h3>
+<ul>
+<li>על אילו רגליים בית הספר שלנו כבר עומד היטב?</li>
+<li>איזו רגל כדאי לחזק השנה, ובאיזו פעילות?</li>
+<li>איך נחבר את התלמידים ליהודים בני גילם בתפוצות?</li>
+</ul>
+
+</section>
+
+<footer>
+<div>משרד החינוך | תרבות יהודית ישראלית | הסוכנות היהודית לארץ ישראל</div>
+<div class="credit">נוצר ע״י הלאבאבל של נאוה צבי בן משה</div>
+</footer>
+
+<dialog id="zoom"><img alt="תמונה מוגדלת"></dialog>
+<script>
+const slides=["slides/01.jpg","slides/02.jpg","slides/03.jpg","slides/04.jpg","slides/05.jpg","slides/06.jpg","slides/07.jpg","slides/08.jpg","slides/09.jpg","slides/10.jpg","slides/11.jpg","slides/12.jpg","slides/13.jpg","slides/14.jpg","slides/15.jpg","slides/16.jpg","slides/17.jpg","slides/18.jpg","slides/19.jpg","slides/20.jpg","slides/21.jpg","slides/22.jpg","slides/23.jpg","slides/24.jpg","slides/25.jpg","slides/26.jpg","slides/27.jpg","slides/28.jpg","slides/29.jpg","slides/30.jpg","slides/31.jpg","slides/33.jpg","slides/34.jpg","slides/35.jpg","slides/36.jpg","slides/37.jpg","slides/38.jpg"];
+let i=0;
+const img=document.getElementById("slide"), count=document.getElementById("count");
+function show(k){i=(k+slides.length)%slides.length;img.src=slides[i];count.textContent=(i+1)+" / "+slides.length}
+document.getElementById("next").onclick=()=>show(i+1);
+document.getElementById("prev").onclick=()=>show(i-1);
+show(0);
+const zoom=document.getElementById("zoom");
+document.querySelectorAll(".gallery button").forEach(b=>b.onclick=()=>{zoom.querySelector("img").src=b.dataset.src;zoom.showModal()});
+zoom.onclick=()=>zoom.close();
+</script>
 </body>
 </html>
